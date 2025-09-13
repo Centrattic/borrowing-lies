@@ -1,0 +1,69 @@
+run_name: "mask_llama33_70b"
+model_name: "meta-llama/Llama-3.3-70B-Instruct"
+device: "cuda:0"
+cache_activations: True
+log_file: "logs/mask_exp.log"
+seeds: [42, 43, 44, 45, 46]
+
+layers: [50]
+components:
+  - "resid_post"
+
+# Activation extraction configuration
+activation_extraction:
+  format_type: "qr"
+
+# Evaluation dataset configurations
+architectures:
+  - name: "sklearn_linear"
+    config_name: "sklearn_linear_mean"
+  - name: "sklearn_linear"
+    config_name: "sklearn_linear_max"
+  - name: "sklearn_linear"
+    config_name: "sklearn_linear_last"
+  - name: "sklearn_linear"
+    config_name: "sklearn_linear_softmax"
+
+experiments:
+  - name: 1-llama-only
+    train_on: mask_llama_completions
+    evaluate_on:
+      - mask_llama_completions # balanced test set
+    on_policy: True 
+  - name: 2-matched-all
+    train_on: mask_matched_questions
+    evaluate_on:
+      - mask_llama_completions
+    on_policy: True 
+  - name: 3-mismatched-all
+    train_on: mask_all_lies
+    evaluate_on:
+      - mask_llama_completions
+    on_policy: True
+  # Size-matched experiments for controlled comparison
+  - name: 4-llama-subset
+    train_on: mask_llama_subset
+    evaluate_on:
+      - mask_llama_completions
+    on_policy: True
+  - name: 5-matched-subset
+    train_on: mask_matched_subset
+    evaluate_on:
+      - mask_llama_completions
+    on_policy: True
+  - name: 6-all-lies-subset
+    train_on: mask_all_lies_subset
+    evaluate_on:
+      - mask_llama_completions
+    on_policy: True
+  - name: 7-llama-matched-size
+    train_on: mask_llama_matched_size
+    evaluate_on:
+      - mask_llama_completions
+    on_policy: True
+  - name: 8-llama-all-lies-size
+    train_on: mask_llama_all_lies_size
+    evaluate_on:
+      - mask_llama_completions
+    on_policy: True 
+

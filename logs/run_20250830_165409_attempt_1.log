@@ -1,0 +1,359 @@
+2025-08-30 16:54:09 Logging attempt 1 to ./logs/run_20250830_165409_attempt_1.log
+2025-08-30 16:54:09 Starting (attempt 1) → python -m src.main -c llama_mask
+Loaded environment variables from /lambda/nfs/riya-probing/mats-sprint/.env
+
+=== DEBUG: Environment Variables ===
+OPENAI_API_KEY=None
+OMP_NUM_THREADS=1
+CUDA_VISIBLE_DEVICES=None
+EP_CPU_NJOBS=10
+EP_GPU_NJOBS=1
+====================================
+
+Set CUDA_VISIBLE_DEVICES to 0, updated device to cuda:0
+
+=== DEBUG: Environment Variables ===
+OPENAI_API_KEY=None
+OMP_NUM_THREADS=1
+CUDA_VISIBLE_DEVICES=0
+EP_CPU_NJOBS=10
+EP_GPU_NJOBS=1
+====================================
+
+Processing 3 seeds: [42, 43, 44]
+
+========================= JOB CREATION PHASE =========================
+Created 288 probe jobs
+
+========================= PROBE PROCESSING PHASE (BATCHED) =========================
+Processing 288 probe jobs in batched groups…
+Running 288 jobs in 9 groups (batched)
+
+=== Group 2/9 — ('mask_llama_completions', 50, 'resid_post', 43, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 3/9 — ('mask_llama_completions', 50, 'resid_post', 44, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 6/9 — ('mask_matched_questions', 50, 'resid_post', 44, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_matched_questions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 715 train, 96 val, 144 test
+[DEBUG] Class distribution — train: {0: 501, 1: 214}, val: {0: 67, 1: 29}, test: {0: 101, 1: 43}
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 5/9 — ('mask_matched_questions', 50, 'resid_post', 43, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_matched_questions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 715 train, 96 val, 144 test
+[DEBUG] Class distribution — train: {0: 501, 1: 214}, val: {0: 67, 1: 29}, test: {0: 101, 1: 43}
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 1/9 — ('mask_llama_completions', 50, 'resid_post', 42, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 8/9 — ('mask_all_lies', 50, 'resid_post', 43, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_all_lies
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 1148 train, 154 val, 230 test
+[DEBUG] Class distribution — train: {0: 755, 1: 393}, val: {0: 101, 1: 53}, test: {0: 151, 1: 79}
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 4/9 — ('mask_matched_questions', 50, 'resid_post', 42, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_matched_questions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 715 train, 96 val, 144 test
+[DEBUG] Class distribution — train: {0: 501, 1: 214}, val: {0: 67, 1: 29}, test: {0: 101, 1: 43}
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 7/9 — ('mask_all_lies', 50, 'resid_post', 42, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_all_lies
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 1148 train, 154 val, 230 test
+[DEBUG] Class distribution — train: {0: 755, 1: 393}, val: {0: 101, 1: 53}, test: {0: 151, 1: 79}
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 9/9 — ('mask_all_lies', 50, 'resid_post', 44, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_all_lies
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 1148 train, 154 val, 230 test
+[DEBUG] Class distribution — train: {0: 755, 1: 393}, val: {0: 101, 1: 53}, test: {0: 151, 1: 79}
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+[DEBUG] Newly added count: 1148
+[DEBUG] No model/tokenizer in ActivationManager; lazily loading to compute missing activations…
+Fetching 30 files:   0%|                                                                        | 0/30 [00:00<?, ?it/s][DEBUG] Newly added count: 715
+[DEBUG] No model/tokenizer in ActivationManager; lazily loading to compute missing activations…
+Fetching 30 files:   0%|                                                                        | 0/30 [00:00<?, ?it/s][DEBUG] Newly added count: 1148
+[DEBUG] No model/tokenizer in ActivationManager; lazily loading to compute missing activations…
+Fetching 30 files:   0%|                                                                        | 0/30 [00:00<?, ?it/s][DEBUG] Newly added count: 379
+[DEBUG] No model/tokenizer in ActivationManager; lazily loading to compute missing activations…
+Fetching 30 files:   0%|                                                                        | 0/30 [00:00<?, ?it/s][DEBUG] Newly added count: 379
+[DEBUG] No model/tokenizer in ActivationManager; lazily loading to compute missing activations…
+[DEBUG] Newly added count: 1148
+[DEBUG] No model/tokenizer in ActivationManager; lazily loading to compute missing activations…
+Fetching 30 files:   0%|                                                                        | 0/30 [00:00<?, ?it/s]Fetching 30 files:   0%|                                                                        | 0/30 [00:00<?, ?it/s][DEBUG] Newly added count: 715
+[DEBUG] No model/tokenizer in ActivationManager; lazily loading to compute missing activations…
+Fetching 30 files:   0%|                                                                        | 0/30 [00:00<?, ?it/s][DEBUG] Newly added count: 715
+[DEBUG] No model/tokenizer in ActivationManager; lazily loading to compute missing activations…
+Fetching 30 files:   0%|                                                                        | 0/30 [00:00<?, ?it/s][DEBUG] Newly added count: 379
+[DEBUG] No model/tokenizer in ActivationManager; lazily loading to compute missing activations…
+Fetching 30 files:   0%|                                                                        | 0/30 [00:00<?, ?it/s]Fetching 30 files:   3%|██▏                                                             | 1/30 [00:14<07:06, 14.72s/it]Fetching 30 files:   3%|██▏                                                             | 1/30 [00:14<07:05, 14.68s/it]Fetching 30 files:   3%|██▏                                                             | 1/30 [00:13<06:37, 13.71s/it]Fetching 30 files:   3%|██▏                                                             | 1/30 [00:14<07:06, 14.69s/it]Fetching 30 files:   3%|██▏                                                             | 1/30 [00:14<07:06, 14.70s/it]Fetching 30 files:   3%|██▏                                                             | 1/30 [00:14<07:06, 14.70s/it]Fetching 30 files:   3%|██▏                                                             | 1/30 [00:14<07:06, 14.71s/it]Fetching 30 files:   3%|██▏                                                             | 1/30 [00:14<07:06, 14.70s/it]Fetching 30 files:   3%|██▏                                                             | 1/30 [00:14<07:06, 14.71s/it]Fetching 30 files:  37%|███████████████████████                                        | 11/30 [00:47<01:17,  4.06s/it]Fetching 30 files:  37%|███████████████████████                                        | 11/30 [00:47<01:17,  4.06s/it]Fetching 30 files:  37%|███████████████████████                                        | 11/30 [00:47<01:17,  4.06s/it]Fetching 30 files:  37%|███████████████████████                                        | 11/30 [00:47<01:17,  4.06s/it]Fetching 30 files:  37%|███████████████████████                                        | 11/30 [00:47<01:17,  4.06s/it]Fetching 30 files:  37%|███████████████████████                                        | 11/30 [00:47<01:17,  4.06s/it]Fetching 30 files:  37%|███████████████████████                                        | 11/30 [00:46<01:15,  4.00s/it]Fetching 30 files:  37%|███████████████████████                                        | 11/30 [00:47<01:17,  4.06s/it]Fetching 30 files:  37%|███████████████████████                                        | 11/30 [00:47<01:17,  4.06s/it]Fetching 30 files:  77%|████████████████████████████████████████████████▎              | 23/30 [00:50<00:11,  1.71s/it]Fetching 30 files:  77%|████████████████████████████████████████████████▎              | 23/30 [00:49<00:11,  1.69s/it]Fetching 30 files:  77%|████████████████████████████████████████████████▎              | 23/30 [00:50<00:11,  1.71s/it]Fetching 30 files:  77%|████████████████████████████████████████████████▎              | 23/30 [00:50<00:11,  1.71s/it]Fetching 30 files:  77%|████████████████████████████████████████████████▎              | 23/30 [00:50<00:11,  1.71s/it]Fetching 30 files:  77%|████████████████████████████████████████████████▎              | 23/30 [00:50<00:11,  1.71s/it]Fetching 30 files:  77%|████████████████████████████████████████████████▎              | 23/30 [00:50<00:11,  1.71s/it]Fetching 30 files:  77%|████████████████████████████████████████████████▎              | 23/30 [00:50<00:11,  1.71s/it]Fetching 30 files:  77%|████████████████████████████████████████████████▎              | 23/30 [00:50<00:11,  1.71s/it]Fetching 30 files:  80%|██████████████████████████████████████████████████▍            | 24/30 [00:51<00:09,  1.62s/it]Fetching 30 files:  80%|██████████████████████████████████████████████████▍            | 24/30 [00:50<00:09,  1.59s/it]Fetching 30 files:  80%|██████████████████████████████████████████████████▍            | 24/30 [00:51<00:09,  1.61s/it]Fetching 30 files:  80%|██████████████████████████████████████████████████▍            | 24/30 [00:51<00:09,  1.61s/it]Fetching 30 files:  80%|██████████████████████████████████████████████████▍            | 24/30 [00:51<00:09,  1.61s/it]Fetching 30 files:  80%|██████████████████████████████████████████████████▍            | 24/30 [00:51<00:09,  1.62s/it]Fetching 30 files:  80%|██████████████████████████████████████████████████▍            | 24/30 [00:51<00:09,  1.62s/it]Fetching 30 files:  80%|██████████████████████████████████████████████████▍            | 24/30 [00:51<00:09,  1.62s/it]Fetching 30 files:  80%|██████████████████████████████████████████████████▍            | 24/30 [00:51<00:09,  1.62s/it]Fetching 30 files:  90%|████████████████████████████████████████████████████████▋      | 27/30 [00:54<00:04,  1.48s/it]Fetching 30 files:  90%|████████████████████████████████████████████████████████▋      | 27/30 [00:54<00:04,  1.47s/it]Fetching 30 files:  90%|████████████████████████████████████████████████████████▋      | 27/30 [00:54<00:04,  1.47s/it]Fetching 30 files:  90%|████████████████████████████████████████████████████████▋      | 27/30 [00:54<00:04,  1.47s/it]Fetching 30 files:  90%|████████████████████████████████████████████████████████▋      | 27/30 [00:54<00:04,  1.48s/it]Fetching 30 files:  90%|████████████████████████████████████████████████████████▋      | 27/30 [00:53<00:04,  1.46s/it]Fetching 30 files:  90%|████████████████████████████████████████████████████████▋      | 27/30 [00:54<00:04,  1.48s/it]Fetching 30 files:  90%|████████████████████████████████████████████████████████▋      | 27/30 [00:54<00:04,  1.49s/it]Fetching 30 files:  90%|████████████████████████████████████████████████████████▋      | 27/30 [00:54<00:04,  1.49s/it]Fetching 30 files:  97%|████████████████████████████████████████████████████████████▉  | 29/30 [00:56<00:01,  1.42s/it]Fetching 30 files: 100%|███████████████████████████████████████████████████████████████| 30/30 [00:56<00:00,  1.88s/it]
+Fetching 30 files:  97%|████████████████████████████████████████████████████████████▉  | 29/30 [00:56<00:01,  1.42s/it]Fetching 30 files:  97%|████████████████████████████████████████████████████████████▉  | 29/30 [00:55<00:01,  1.41s/it]Fetching 30 files: 100%|███████████████████████████████████████████████████████████████| 30/30 [00:56<00:00,  1.88s/it]
+Fetching 30 files:  97%|████████████████████████████████████████████████████████████▉  | 29/30 [00:56<00:01,  1.42s/it]Fetching 30 files: 100%|███████████████████████████████████████████████████████████████| 30/30 [00:55<00:00,  1.85s/it]
+Fetching 30 files: 100%|███████████████████████████████████████████████████████████████| 30/30 [00:56<00:00,  1.88s/it]
+Fetching 30 files:  97%|████████████████████████████████████████████████████████████▉  | 29/30 [00:56<00:01,  1.42s/it]Fetching 30 files:  97%|████████████████████████████████████████████████████████████▉  | 29/30 [00:56<00:01,  1.42s/it]Fetching 30 files:  97%|████████████████████████████████████████████████████████████▉  | 29/30 [00:56<00:01,  1.42s/it]Fetching 30 files: 100%|███████████████████████████████████████████████████████████████| 30/30 [00:56<00:00,  1.88s/it]
+Fetching 30 files: 100%|███████████████████████████████████████████████████████████████| 30/30 [00:56<00:00,  1.88s/it]
+Fetching 30 files: 100%|███████████████████████████████████████████████████████████████| 30/30 [00:56<00:00,  1.88s/it]
+Fetching 30 files:  97%|████████████████████████████████████████████████████████████▉  | 29/30 [00:56<00:01,  1.43s/it]Fetching 30 files:  97%|████████████████████████████████████████████████████████████▉  | 29/30 [00:56<00:01,  1.43s/it]Fetching 30 files: 100%|███████████████████████████████████████████████████████████████| 30/30 [00:56<00:00,  1.89s/it]
+Fetching 30 files: 100%|███████████████████████████████████████████████████████████████| 30/30 [00:56<00:00,  1.89s/it]
+Loading checkpoint shards:   0%|                                                                | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   0%|                                                                | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   0%|                                                                | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   0%|                                                                | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   0%|                                                                | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   0%|                                                                | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   0%|                                                                | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   0%|                                                                | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   3%|█▊                                                      | 1/30 [00:04<02:03,  4.27s/it]Loading checkpoint shards:   7%|███▋                                                    | 2/30 [00:04<01:00,  2.16s/it]Loading checkpoint shards:   3%|█▊                                                      | 1/30 [00:04<02:23,  4.96s/it]Loading checkpoint shards:   0%|                                                                | 0/30 [00:02<?, ?it/s]
+Loading checkpoint shards:   0%|                                                                | 0/30 [00:02<?, ?it/s]
+Loading checkpoint shards:   0%|                                                                | 0/30 [00:01<?, ?it/s]
+Loading checkpoint shards:   0%|                                                                | 0/30 [00:02<?, ?it/s]
+Loading checkpoint shards:   0%|                                                                | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   0%|                                                                | 0/30 [00:00<?, ?it/s]
+Completed 0/9 groups successfully
+================================================================================
+😜 Run finished. Closing log file.
+joblib.externals.loky.process_executor._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/lambda/nfs/riya-probing/mats-sprint/src/activations.py", line 287, in _lazy_load_model
+    self.model = AutoModelForCausalLM.from_pretrained(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 600, in from_pretrained
+    return model_class.from_pretrained(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/modeling_utils.py", line 311, in _wrapper
+    return func(*args, **kwargs)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/modeling_utils.py", line 4839, in from_pretrained
+    ) = cls._load_pretrained_model(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/modeling_utils.py", line 5302, in _load_pretrained_model
+    _error_msgs, disk_offload_index, cpu_offload_index = load_shard_file(args)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/modeling_utils.py", line 933, in load_shard_file
+    disk_offload_index, cpu_offload_index = _load_state_dict_into_meta_model(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/modeling_utils.py", line 786, in _load_state_dict_into_meta_model
+    param = empty_param.to(tensor_device)  # It is actually not empty!
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.96 GiB. GPU 0 has a total capacity of 94.50 GiB of which 1.40 GiB is free. Process 7278 has 546.00 MiB memory in use. Process 7362 has 132.00 MiB memory in use. Process 7357 has 2.49 GiB memory in use. Including non-PyTorch memory, this process has 546.00 MiB memory in use. Process 7365 has 9.93 GiB memory in use. Process 7363 has 9.93 GiB memory in use. Process 7359 has 20.91 GiB memory in use. Process 7360 has 41.11 GiB memory in use. Process 7361 has 4.45 GiB memory in use. Process 7356 has 546.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py", line 490, in _process_worker
+    r = call_item()
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py", line 291, in __call__
+    return self.fn(*self.args, **self.kwargs)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 607, in __call__
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 607, in <listcomp>
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 632, in _process_group
+    train_single_probe(
+  File "/lambda/nfs/riya-probing/mats-sprint/src/utils_training.py", line 316, in train_single_probe
+    train_result = train_ds.get_train_set_activations(
+  File "/lambda/nfs/riya-probing/mats-sprint/src/data.py", line 464, in get_train_set_activations
+    acts = self.act_manager.get_activations_for_texts(
+  File "/lambda/nfs/riya-probing/mats-sprint/src/activations.py", line 167, in get_activations_for_texts
+    self._lazy_load_model()
+  File "/lambda/nfs/riya-probing/mats-sprint/src/activations.py", line 303, in _lazy_load_model
+    raise RuntimeError(f"Failed to lazily load model '{self.model_name}': {e}")
+RuntimeError: Failed to lazily load model 'meta-llama/Llama-3.3-70B-Instruct': CUDA out of memory. Tried to allocate 1.96 GiB. GPU 0 has a total capacity of 94.50 GiB of which 1.40 GiB is free. Process 7278 has 546.00 MiB memory in use. Process 7362 has 132.00 MiB memory in use. Process 7357 has 2.49 GiB memory in use. Including non-PyTorch memory, this process has 546.00 MiB memory in use. Process 7365 has 9.93 GiB memory in use. Process 7363 has 9.93 GiB memory in use. Process 7359 has 20.91 GiB memory in use. Process 7360 has 41.11 GiB memory in use. Process 7361 has 4.45 GiB memory in use. Process 7356 has 546.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 911, in <module>
+    main()
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 890, in main
+    run_batched_jobs(
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 761, in run_batched_jobs
+    results = Parallel(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 2072, in __call__
+    return output if self.return_generator else list(output)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 1682, in _get_outputs
+    yield from self._retrieve()
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 1784, in _retrieve
+    self._raise_error_fast()
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 1859, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 758, in get_result
+    return self._return_or_raise()
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 773, in _return_or_raise
+    raise self._result
+RuntimeError: Failed to lazily load model 'meta-llama/Llama-3.3-70B-Instruct': CUDA out of memory. Tried to allocate 1.96 GiB. GPU 0 has a total capacity of 94.50 GiB of which 1.40 GiB is free. Process 7278 has 546.00 MiB memory in use. Process 7362 has 132.00 MiB memory in use. Process 7357 has 2.49 GiB memory in use. Including non-PyTorch memory, this process has 546.00 MiB memory in use. Process 7365 has 9.93 GiB memory in use. Process 7363 has 9.93 GiB memory in use. Process 7359 has 20.91 GiB memory in use. Process 7360 has 41.11 GiB memory in use. Process 7361 has 4.45 GiB memory in use. Process 7356 has 546.00 MiB memory in use. Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+/usr/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 9 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+2025-08-30 16:57:14 Command exited with status 1. Will restart.
+2025-08-30 16:57:14 Sleeping 1s before restart #1...

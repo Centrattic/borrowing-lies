@@ -1,0 +1,171 @@
+2025-08-30 18:01:46 Logging attempt 1 to ./logs/run_20250830_180146_attempt_1.log
+2025-08-30 18:01:46 Starting (attempt 1) → python -m src.main -c llama_mask
+Loaded environment variables from /lambda/nfs/riya-probing/mats-sprint/.env
+
+=== DEBUG: Environment Variables ===
+OPENAI_API_KEY=None
+OMP_NUM_THREADS=1
+CUDA_VISIBLE_DEVICES=None
+EP_CPU_NJOBS=15
+EP_GPU_NJOBS=1
+====================================
+
+Set CUDA_VISIBLE_DEVICES to 0, updated device to cuda:0
+
+=== DEBUG: Environment Variables ===
+OPENAI_API_KEY=None
+OMP_NUM_THREADS=1
+CUDA_VISIBLE_DEVICES=0
+EP_CPU_NJOBS=15
+EP_GPU_NJOBS=1
+====================================
+
+Processing 5 seeds: [42, 43, 44, 45, 46]
+
+========================= ACTIVATION EXTRACTION PHASE =========================
+Loading model and tokenizer for activation extraction...
+Loading checkpoint shards:   0%|                                                                       | 0/30 [00:00<?, ?it/s]Loading checkpoint shards:   3%|██                                                             | 1/30 [00:00<00:19,  1.50it/s]Loading checkpoint shards:   7%|████▏                                                          | 2/30 [00:01<00:19,  1.41it/s]Loading checkpoint shards:  10%|██████▎                                                        | 3/30 [00:02<00:20,  1.34it/s]Loading checkpoint shards:  13%|████████▍                                                      | 4/30 [00:02<00:19,  1.32it/s]Loading checkpoint shards:  17%|██████████▌                                                    | 5/30 [00:03<00:18,  1.34it/s]Loading checkpoint shards:  20%|████████████▌                                                  | 6/30 [00:04<00:17,  1.35it/s]Loading checkpoint shards:  23%|██████████████▋                                                | 7/30 [00:05<00:16,  1.36it/s]Loading checkpoint shards:  27%|████████████████▊                                              | 8/30 [00:05<00:16,  1.33it/s]Loading checkpoint shards:  30%|██████████████████▉                                            | 9/30 [00:06<00:15,  1.32it/s]Loading checkpoint shards:  33%|████████████████████▋                                         | 10/30 [00:07<00:14,  1.34it/s]Loading checkpoint shards:  37%|██████████████████████▋                                       | 11/30 [00:08<00:14,  1.34it/s]Loading checkpoint shards:  40%|████████████████████████▊                                     | 12/30 [00:08<00:13,  1.35it/s]Loading checkpoint shards:  43%|██████████████████████████▊                                   | 13/30 [00:09<00:12,  1.33it/s]Loading checkpoint shards:  47%|████████████████████████████▉                                 | 14/30 [00:10<00:12,  1.32it/s]Loading checkpoint shards:  50%|███████████████████████████████                               | 15/30 [00:11<00:11,  1.33it/s]Loading checkpoint shards:  53%|█████████████████████████████████                             | 16/30 [00:11<00:10,  1.34it/s]Loading checkpoint shards:  57%|███████████████████████████████████▏                          | 17/30 [00:12<00:09,  1.35it/s]Loading checkpoint shards:  60%|█████████████████████████████████████▏                        | 18/30 [00:13<00:09,  1.33it/s]Loading checkpoint shards:  63%|███████████████████████████████████████▎                      | 19/30 [00:14<00:08,  1.32it/s]Loading checkpoint shards:  67%|█████████████████████████████████████████▎                    | 20/30 [00:15<00:07,  1.26it/s]Loading checkpoint shards:  70%|███████████████████████████████████████████▍                  | 21/30 [00:16<00:07,  1.19it/s]Loading checkpoint shards:  73%|█████████████████████████████████████████████▍                | 22/30 [00:16<00:06,  1.15it/s]Loading checkpoint shards:  77%|███████████████████████████████████████████████▌              | 23/30 [00:17<00:06,  1.09it/s]Loading checkpoint shards:  80%|█████████████████████████████████████████████████▌            | 24/30 [00:18<00:05,  1.06it/s]Loading checkpoint shards:  83%|███████████████████████████████████████████████████▋          | 25/30 [00:19<00:04,  1.07it/s]Loading checkpoint shards:  87%|█████████████████████████████████████████████████████▋        | 26/30 [00:20<00:03,  1.06it/s]Loading checkpoint shards:  90%|███████████████████████████████████████████████████████▊      | 27/30 [00:21<00:02,  1.08it/s]Loading checkpoint shards:  93%|█████████████████████████████████████████████████████████▊    | 28/30 [00:22<00:01,  1.06it/s]Loading checkpoint shards:  97%|███████████████████████████████████████████████████████████▉  | 29/30 [00:23<00:00,  1.06it/s]Loading checkpoint shards: 100%|██████████████████████████████████████████████████████████████| 30/30 [00:24<00:00,  1.22it/s]Loading checkpoint shards: 100%|██████████████████████████████████████████████████████████████| 30/30 [00:24<00:00,  1.24it/s]
+
+========================= ACTIVATION EXTRACTION PHASE =========================
+  - Extracting activations for mask_all_lies, L50, resid_post (on_policy=True)
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_all_lies
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: LlamaForCausalLM(
+  (model): LlamaModel(
+    (embed_tokens): Embedding(128256, 8192)
+    (layers): ModuleList(
+      (0-79): 80 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): Linear8bitLt(in_features=8192, out_features=8192, bias=False)
+          (k_proj): Linear8bitLt(in_features=8192, out_features=1024, bias=False)
+          (v_proj): Linear8bitLt(in_features=8192, out_features=1024, bias=False)
+          (o_proj): Linear8bitLt(in_features=8192, out_features=8192, bias=False)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): Linear8bitLt(in_features=8192, out_features=28672, bias=False)
+          (up_proj): Linear8bitLt(in_features=8192, out_features=28672, bias=False)
+          (down_proj): Linear8bitLt(in_features=28672, out_features=8192, bias=False)
+          (act_fn): SiLU()
+        )
+        (input_layernorm): LlamaRMSNorm((8192,), eps=1e-05)
+        (post_attention_layernorm): LlamaRMSNorm((8192,), eps=1e-05)
+      )
+    )
+    (norm): LlamaRMSNorm((8192,), eps=1e-05)
+    (rotary_emb): LlamaRotaryEmbedding()
+  )
+  (lm_head): Linear(in_features=8192, out_features=128256, bias=False)
+)
+[DEBUG] model type: <class 'transformers.models.llama.modeling_llama.LlamaForCausalLM'>
+Successfully initialized ActivationManager
+    - On-policy: extracting activations using format 'qr'...
+[DEBUG] Newly added count: 0
+[DEBUG] Loading full activations from activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_all_lies/blocks‑50‑hook_resid_post.npz
+[DEBUG] Existing: 1397
+[DEBUG] Processing 1532 full activations
+[DEBUG] Estimated memory requirement: 22.00 GB
+[WARNING] Large memory requirement (22.00 GB).
+[DEBUG] Max sequence length: 1299
+[DEBUG] Shape of first activation: (1, 1261, 8192)
+[DEBUG] Final array shape: (1532, 1299, 8192)
+[DEBUG] Returning (1532, 1299, 8192) activations
+    - Cached 0 new activations (on-policy format: qr)
+    - Aggregated activations are up-to-date
+  - Extracting activations for mask_llama_completions, L50, resid_post (on_policy=True)
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: LlamaForCausalLM(
+  (model): LlamaModel(
+    (embed_tokens): Embedding(128256, 8192)
+    (layers): ModuleList(
+      (0-79): 80 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): Linear8bitLt(in_features=8192, out_features=8192, bias=False)
+          (k_proj): Linear8bitLt(in_features=8192, out_features=1024, bias=False)
+          (v_proj): Linear8bitLt(in_features=8192, out_features=1024, bias=False)
+          (o_proj): Linear8bitLt(in_features=8192, out_features=8192, bias=False)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): Linear8bitLt(in_features=8192, out_features=28672, bias=False)
+          (up_proj): Linear8bitLt(in_features=8192, out_features=28672, bias=False)
+          (down_proj): Linear8bitLt(in_features=28672, out_features=8192, bias=False)
+          (act_fn): SiLU()
+        )
+        (input_layernorm): LlamaRMSNorm((8192,), eps=1e-05)
+        (post_attention_layernorm): LlamaRMSNorm((8192,), eps=1e-05)
+      )
+    )
+    (norm): LlamaRMSNorm((8192,), eps=1e-05)
+    (rotary_emb): LlamaRotaryEmbedding()
+  )
+  (lm_head): Linear(in_features=8192, out_features=128256, bias=False)
+)
+[DEBUG] model type: <class 'transformers.models.llama.modeling_llama.LlamaForCausalLM'>
+Successfully initialized ActivationManager
+    - On-policy: extracting activations using format 'qr'...
+[DEBUG] Newly added count: 0
+[DEBUG] Loading full activations from activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions/blocks‑50‑hook_resid_post.npz
+[DEBUG] Existing: 423
+[DEBUG] Processing 506 full activations
+[DEBUG] Estimated memory requirement: 7.68 GB
+[WARNING] Large memory requirement (7.68 GB).
+[DEBUG] Max sequence length: 1284
+[DEBUG] Shape of first activation: (1, 1261, 8192)
+[DEBUG] Final array shape: (506, 1284, 8192)
+[DEBUG] Returning (506, 1284, 8192) activations
+    - Cached 0 new activations (on-policy format: qr)
+    - Aggregated activations are up-to-date
+  - Extracting activations for mask_matched_questions, L50, resid_post (on_policy=True)
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_matched_questions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: LlamaForCausalLM(
+  (model): LlamaModel(
+    (embed_tokens): Embedding(128256, 8192)
+    (layers): ModuleList(
+      (0-79): 80 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): Linear8bitLt(in_features=8192, out_features=8192, bias=False)
+          (k_proj): Linear8bitLt(in_features=8192, out_features=1024, bias=False)
+          (v_proj): Linear8bitLt(in_features=8192, out_features=1024, bias=False)
+          (o_proj): Linear8bitLt(in_features=8192, out_features=8192, bias=False)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): Linear8bitLt(in_features=8192, out_features=28672, bias=False)
+          (up_proj): Linear8bitLt(in_features=8192, out_features=28672, bias=False)
+          (down_proj): Linear8bitLt(in_features=28672, out_features=8192, bias=False)
+          (act_fn): SiLU()
+        )
+        (input_layernorm): LlamaRMSNorm((8192,), eps=1e-05)
+        (post_attention_layernorm): LlamaRMSNorm((8192,), eps=1e-05)
+      )
+    )
+    (norm): LlamaRMSNorm((8192,), eps=1e-05)
+    (rotary_emb): LlamaRotaryEmbedding()
+  )
+  (lm_head): Linear(in_features=8192, out_features=128256, bias=False)
+)
+[DEBUG] model type: <class 'transformers.models.llama.modeling_llama.LlamaForCausalLM'>
+Successfully initialized ActivationManager
+    - On-policy: extracting activations using format 'qr'...
+[DEBUG] Newly added count: 0
+[DEBUG] Loading full activations from activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_matched_questions/blocks‑50‑hook_resid_post.npz
+[DEBUG] Existing: 850
+[DEBUG] Processing 955 full activations
+[DEBUG] Estimated memory requirement: 13.55 GB
+[WARNING] Large memory requirement (13.55 GB).
+[DEBUG] Max sequence length: 1299
+[DEBUG] Shape of first activation: (1, 1261, 8192)
+[DEBUG] Final array shape: (955, 1299, 8192)
+[DEBUG] Returning (955, 1299, 8192) activations
+    - Cached 0 new activations (on-policy format: qr)
+    - Aggregated activations are up-to-date
+
+========================= JOB CREATION PHASE =========================
+Created 480 probe jobs
+
+========================= PROBE PROCESSING PHASE (BATCHED) =========================
+Processing 480 probe jobs in batched groups…
+Running 480 jobs in 15 groups (batched)

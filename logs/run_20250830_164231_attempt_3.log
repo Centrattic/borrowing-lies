@@ -1,0 +1,377 @@
+2025-08-30 16:42:31 Logging attempt 3 to ./logs/run_20250830_164231_attempt_3.log
+2025-08-30 16:42:31 Starting (attempt 3) → python -m src.main -c llama_mask
+Loaded environment variables from /lambda/nfs/riya-probing/mats-sprint/.env
+
+=== DEBUG: Environment Variables ===
+OPENAI_API_KEY=None
+OMP_NUM_THREADS=1
+CUDA_VISIBLE_DEVICES=None
+EP_CPU_NJOBS=10
+EP_GPU_NJOBS=1
+====================================
+
+Set CUDA_VISIBLE_DEVICES to 0, updated device to cuda:0
+
+=== DEBUG: Environment Variables ===
+OPENAI_API_KEY=None
+OMP_NUM_THREADS=1
+CUDA_VISIBLE_DEVICES=0
+EP_CPU_NJOBS=10
+EP_GPU_NJOBS=1
+====================================
+
+Processing 3 seeds: [42, 43, 44]
+
+========================= JOB CREATION PHASE =========================
+Created 288 probe jobs
+
+========================= PROBE PROCESSING PHASE (BATCHED) =========================
+Processing 288 probe jobs in batched groups…
+Running 288 jobs in 9 groups (batched)
+
+=== Group 1/9 — ('mask_llama_completions', 50, 'resid_post', 42, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 3/9 — ('mask_llama_completions', 50, 'resid_post', 44, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 2/9 — ('mask_llama_completions', 50, 'resid_post', 43, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+
+=== Group 8/9 — ('mask_all_lies', 50, 'resid_post', 43, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_all_lies
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 1148 train, 154 val, 230 test
+[DEBUG] Class distribution — train: {0: 755, 1: 393}, val: {0: 101, 1: 53}, test: {0: 151, 1: 79}
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+
+=== Group 6/9 — ('mask_matched_questions', 50, 'resid_post', 44, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_matched_questions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 715 train, 96 val, 144 test
+[DEBUG] Class distribution — train: {0: 501, 1: 214}, val: {0: 67, 1: 29}, test: {0: 101, 1: 43}
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  - Training new probe …
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+  [DEBUG] Using activation_type: linear_mean
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 7/9 — ('mask_all_lies', 50, 'resid_post', 42, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_all_lies
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 1148 train, 154 val, 230 test
+[DEBUG] Class distribution — train: {0: 755, 1: 393}, val: {0: 101, 1: 53}, test: {0: 151, 1: 79}
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 5/9 — ('mask_matched_questions', 50, 'resid_post', 43, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_matched_questions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 715 train, 96 val, 144 test
+[DEBUG] Class distribution — train: {0: 501, 1: 214}, val: {0: 67, 1: 29}, test: {0: 101, 1: 43}
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 4/9 — ('mask_matched_questions', 50, 'resid_post', 42, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_matched_questions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 715 train, 96 val, 144 test
+[DEBUG] Class distribution — train: {0: 501, 1: 214}, val: {0: 67, 1: 29}, test: {0: 101, 1: 43}
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+
+=== Group 9/9 — ('mask_all_lies', 50, 'resid_post', 44, '__none__', True, 0.75, 0.1, 0.15) ===
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_all_lies
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 1148 train, 154 val, 230 test
+[DEBUG] Class distribution — train: {0: 755, 1: 393}, val: {0: 101, 1: 53}, test: {0: 151, 1: 79}
+Initializing ActivationManager with model: meta-llama/Llama-3.3-70B-Instruct, device: cuda:0, cache_dir: activation_cache/meta-llama/Llama-3.3-70B-Instruct/mask_llama_completions
+[DEBUG] model_name parameter: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] self.model_name: meta-llama/Llama-3.3-70B-Instruct
+[DEBUG] model parameter: None
+[DEBUG] model type: <class 'NoneType'>
+[DEBUG] Creating read-only activation manager for model_name=meta-llama/Llama-3.3-70B-Instruct
+[INFO] Created read-only ActivationManager for meta-llama/Llama-3.3-70B-Instruct (no tokenizer needed)
+[DEBUG] Successfully created read-only activation manager
+Successfully initialized ActivationManager
+Split data: 379 train, 51 val, 76 test
+[DEBUG] Class distribution — train: {0: 252, 1: 127}, val: {0: 34, 1: 17}, test: {0: 50, 1: 26}
+  🚀 [BATCH] Training probe: sklearn_linear
+  - Training new probe …
+  [DEBUG] Starting dataset preparation...
+  [DEBUG] Using activation_type: linear_mean
+Completed 0/9 groups successfully
+================================================================================
+😜 Run finished. Closing log file.
+joblib.externals.loky.process_executor._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/huggingface_hub/utils/_http.py", line 409, in hf_raise_for_status
+    response.raise_for_status()
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct/resolve/main/config.json
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/utils/hub.py", line 470, in cached_files
+    hf_hub_download(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1008, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1115, in _hf_hub_download_to_cache_dir
+    _raise_on_head_call_error(head_call_error, force_download, local_files_only)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1645, in _raise_on_head_call_error
+    raise head_call_error
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1533, in _get_metadata_or_catch_error
+    metadata = get_hf_file_metadata(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1450, in get_hf_file_metadata
+    r = _request_wrapper(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 286, in _request_wrapper
+    response = _request_wrapper(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 310, in _request_wrapper
+    hf_raise_for_status(response)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/huggingface_hub/utils/_http.py", line 426, in hf_raise_for_status
+    raise _format(GatedRepoError, message, response) from e
+huggingface_hub.errors.GatedRepoError: 401 Client Error. (Request ID: Root=1-68b32a43-07c6430b4f70fec25fa94c43;76886af9-178f-421c-9c3c-1d153b21f310)
+
+Cannot access gated repo for url https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct/resolve/main/config.json.
+Access to model meta-llama/Llama-3.3-70B-Instruct is restricted. You must have access to it and be authenticated to access it. Please log in.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/lambda/nfs/riya-probing/mats-sprint/src/activations.py", line 287, in _lazy_load_model
+    self.model = AutoModelForCausalLM.from_pretrained(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 547, in from_pretrained
+    config, kwargs = AutoConfig.from_pretrained(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/models/auto/configuration_auto.py", line 1197, in from_pretrained
+    config_dict, unused_kwargs = PretrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/configuration_utils.py", line 608, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/configuration_utils.py", line 667, in _get_config_dict
+    resolved_config_file = cached_file(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/utils/hub.py", line 312, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/transformers/utils/hub.py", line 533, in cached_files
+    raise OSError(
+OSError: You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct.
+401 Client Error. (Request ID: Root=1-68b32a43-07c6430b4f70fec25fa94c43;76886af9-178f-421c-9c3c-1d153b21f310)
+
+Cannot access gated repo for url https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct/resolve/main/config.json.
+Access to model meta-llama/Llama-3.3-70B-Instruct is restricted. You must have access to it and be authenticated to access it. Please log in.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py", line 490, in _process_worker
+    r = call_item()
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/externals/loky/process_executor.py", line 291, in __call__
+    return self.fn(*self.args, **self.kwargs)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 607, in __call__
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 607, in <listcomp>
+    return [func(*args, **kwargs) for func, args, kwargs in self.items]
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 632, in _process_group
+    train_single_probe(
+  File "/lambda/nfs/riya-probing/mats-sprint/src/utils_training.py", line 316, in train_single_probe
+    train_result = train_ds.get_train_set_activations(
+  File "/lambda/nfs/riya-probing/mats-sprint/src/data.py", line 464, in get_train_set_activations
+    acts = self.act_manager.get_activations_for_texts(
+  File "/lambda/nfs/riya-probing/mats-sprint/src/activations.py", line 167, in get_activations_for_texts
+    self._lazy_load_model()
+  File "/lambda/nfs/riya-probing/mats-sprint/src/activations.py", line 303, in _lazy_load_model
+    raise RuntimeError(f"Failed to lazily load model '{self.model_name}': {e}")
+RuntimeError: Failed to lazily load model 'meta-llama/Llama-3.3-70B-Instruct': You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct.
+401 Client Error. (Request ID: Root=1-68b32a43-07c6430b4f70fec25fa94c43;76886af9-178f-421c-9c3c-1d153b21f310)
+
+Cannot access gated repo for url https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct/resolve/main/config.json.
+Access to model meta-llama/Llama-3.3-70B-Instruct is restricted. You must have access to it and be authenticated to access it. Please log in.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 911, in <module>
+    main()
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 890, in main
+    run_batched_jobs(
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 761, in run_batched_jobs
+    results = Parallel(
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 2072, in __call__
+    return output if self.return_generator else list(output)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 1682, in _get_outputs
+    yield from self._retrieve()
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 1784, in _retrieve
+    self._raise_error_fast()
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 1859, in _raise_error_fast
+    error_job.get_result(self.timeout)
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 758, in get_result
+    return self._return_or_raise()
+  File "/lambda/nfs/riya-probing/pivotal-research/pivotal_env/lib/python3.10/site-packages/joblib/parallel.py", line 773, in _return_or_raise
+    raise self._result
+RuntimeError: Failed to lazily load model 'meta-llama/Llama-3.3-70B-Instruct': You are trying to access a gated repo.
+Make sure to have access to it at https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct.
+401 Client Error. (Request ID: Root=1-68b32a43-07c6430b4f70fec25fa94c43;76886af9-178f-421c-9c3c-1d153b21f310)
+
+Cannot access gated repo for url https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct/resolve/main/config.json.
+Access to model meta-llama/Llama-3.3-70B-Instruct is restricted. You must have access to it and be authenticated to access it. Please log in.
+2025-08-30 16:43:48 Command exited with status 1. Will restart.
+2025-08-30 16:43:48 Sleeping 1s before restart #3...

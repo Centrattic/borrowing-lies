@@ -1,0 +1,12 @@
+2025-08-30 15:53:05 Logging attempt 1 to ./logs/run_20250830_155305_attempt_1.log
+2025-08-30 15:53:05 Starting (attempt 1) → python -m src.main -c llama_mask
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 36, in <module>
+    raise FileNotFoundError(
+FileNotFoundError: No .env file found in /lambda/nfs/riya-probing/mats-sprint
+2025-08-30 15:53:18 Command exited with status 1. Will restart.
+2025-08-30 15:53:18 Sleeping 1s before restart #1...

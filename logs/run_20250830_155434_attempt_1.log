@@ -1,0 +1,45 @@
+2025-08-30 15:54:34 Logging attempt 1 to ./logs/run_20250830_155434_attempt_1.log
+2025-08-30 15:54:34 Starting (attempt 1) → python -m src.main -c llama_mask
+Loaded environment variables from /lambda/nfs/riya-probing/mats-sprint/.env
+
+=== DEBUG: Environment Variables ===
+OPENAI_API_KEY=None
+OMP_NUM_THREADS=1
+CUDA_VISIBLE_DEVICES=None
+EP_CPU_NJOBS=10
+EP_GPU_NJOBS=1
+====================================
+
+Set CUDA_VISIBLE_DEVICES to 0, updated device to cuda:0
+
+=== DEBUG: Environment Variables ===
+OPENAI_API_KEY=None
+OMP_NUM_THREADS=1
+CUDA_VISIBLE_DEVICES=0
+EP_CPU_NJOBS=10
+EP_GPU_NJOBS=1
+====================================
+
+Processing 3 seeds: [42, 43, 44]
+
+========================= JOB CREATION PHASE =========================
+================================================================================
+😜 Run finished. Closing log file.
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 892, in <module>
+    main()
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 850, in main
+    all_probe_jobs = create_probe_jobs(
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 404, in create_probe_jobs
+    probe_configs = generate_hyperparameter_sweep(
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 264, in generate_hyperparameter_sweep
+    sweep_configs = [create_probe_config(
+  File "/lambda/nfs/riya-probing/mats-sprint/src/main.py", line 190, in create_probe_config
+    raise ValueError(
+ValueError: Unknown architecture: linear. Only sklearn_linear is supported.
+2025-08-30 15:55:02 Command exited with status 1. Will restart.
+2025-08-30 15:55:02 Sleeping 1s before restart #1...

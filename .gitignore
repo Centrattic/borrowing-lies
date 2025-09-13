@@ -1,0 +1,5 @@
+.env
+mask
+results
+activation_cache
+*.zip

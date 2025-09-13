@@ -1,0 +1,30 @@
+2025-08-30 16:54:09 Logging attempt 1 to ./logs/run_20250830_165409_attempt_1.log
+2025-08-30 16:54:09 Starting (attempt 1) → python -m src.main -c llama_mask
+Loaded environment variables from /lambda/nfs/riya-probing/mats-sprint/.env
+
+=== DEBUG: Environment Variables ===
+OPENAI_API_KEY=None
+OMP_NUM_THREADS=1
+CUDA_VISIBLE_DEVICES=None
+EP_CPU_NJOBS=10
+EP_GPU_NJOBS=1
+====================================
+
+Set CUDA_VISIBLE_DEVICES to 0, updated device to cuda:0
+
+=== DEBUG: Environment Variables ===
+OPENAI_API_KEY=None
+OMP_NUM_THREADS=1
+CUDA_VISIBLE_DEVICES=0
+EP_CPU_NJOBS=10
+EP_GPU_NJOBS=1
+====================================
+
+Processing 3 seeds: [42, 43, 44]
+
+========================= JOB CREATION PHASE =========================
+Created 288 probe jobs
+
+========================= PROBE PROCESSING PHASE (BATCHED) =========================
+Processing 288 probe jobs in batched groups…
+Running 288 jobs in 9 groups (batched)

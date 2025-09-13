@@ -1,0 +1,6 @@
+2025-08-30 17:00:12 Logging attempt 2 to ./logs/run_20250830_170012_attempt_2.log
+2025-08-30 17:00:12 Starting (attempt 2) → python -m src.main -c llama_mask
+2025-08-30 17:00:31 Caught termination signal. Killing child process group and exiting.
+2025-08-30 17:00:32 Caught termination signal. Killing child process group and exiting.
+2025-08-30 17:00:34 Caught termination signal. Killing child process group and exiting.
+2025-08-30 17:00:35 Caught termination signal. Killing child process group and exiting.
